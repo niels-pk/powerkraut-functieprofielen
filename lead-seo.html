@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>PowerKraut — Functieprofiel Lead SEO</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&family=JetBrains+Mono:wght@400;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#000;--bg2:#111;--bg3:#181818;
+  --bd:#2a2a2a;--bd2:#3a3a3a;
+  --txt:#fafafa;--mu:#a3a3a3;--fa:#666;
+  --v1:#6202EF;--v2:#CC85FF;
+  --grad:linear-gradient(135deg,#6202EF,#CC85FF);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--txt);font-family:'Inter',sans-serif;font-size:14px;line-height:1.75;}
+.page{max-width:900px;margin:0 auto;padding-bottom:80px;}
+@media screen{body{padding:32px 16px;}}
+@media print{body{background:#000;padding:0;font-size:11pt;}.page{max-width:100%;}}
+
+.masthead{background:var(--bg2);border:1px solid var(--bd);border-radius:16px;padding:44px 48px 40px;margin-bottom:24px;position:relative;overflow:hidden;}
+.masthead::before{content:'';position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(98,2,239,.18) 0%,transparent 70%);pointer-events:none;}
+.mh-pre{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:2.5px;text-transform:uppercase;color:var(--v2);margin-bottom:14px;}
+.mh-title{font-family:'Sora',sans-serif;font-size:32px;font-weight:700;color:var(--txt);line-height:1.1;letter-spacing:-.02em;margin-bottom:12px;}
+.mh-title em{font-style:normal;color:var(--v2);}
+.mh-sub{font-size:13px;color:var(--mu);max-width:560px;line-height:1.75;font-weight:300;}
+
+.profile{background:var(--bg2);border-radius:14px;border:1px solid var(--bd);overflow:hidden;margin-bottom:20px;}
+.ph-band{height:3px;background:var(--grad);}
+.ph-inner{padding:28px 32px 24px;border-bottom:1px solid var(--bd);}
+.ph-role{font-family:'Sora',sans-serif;font-size:26px;font-weight:700;color:var(--txt);line-height:1.2;letter-spacing:-.02em;margin-bottom:16px;}
+.ph-meta{display:flex;gap:28px;flex-wrap:wrap;align-items:flex-start;}
+.ph-badge-label{font-family:'JetBrains Mono',monospace;font-size:8px;color:var(--fa);display:block;margin-bottom:3px;letter-spacing:1px;text-transform:uppercase;}
+.ph-badge-val{color:var(--txt);font-weight:500;font-size:12.5px;}
+
+.section{border-top:1px solid var(--bd);padding:24px 32px;}
+.section.two-col{display:grid;grid-template-columns:1fr 1fr;gap:28px;}
+.sec-label{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:2.5px;text-transform:uppercase;color:var(--v2);margin-bottom:10px;}
+
+.body-text{font-size:13px;color:var(--mu);line-height:1.8;margin-bottom:12px;font-weight:300;}
+.body-text strong{color:var(--txt);font-weight:500;}
+.body-text:last-child{margin-bottom:0;}
+
+.clean-list{display:flex;flex-direction:column;gap:0;}
+.clean-item{display:grid;grid-template-columns:18px 1fr;gap:8px;padding:8px 0;border-bottom:0.5px solid var(--bd);font-size:13px;color:var(--mu);line-height:1.5;align-items:baseline;font-weight:300;}
+.clean-item:last-child{border-bottom:none;}
+.clean-item-arrow{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--v2);padding-top:1px;}
+.clean-item strong{color:var(--txt);font-weight:500;}
+
+.dec-list{display:flex;flex-direction:column;gap:0;}
+.dec-item{display:grid;grid-template-columns:100px 1fr;gap:12px;padding:8px 0;border-bottom:0.5px solid var(--bd);font-size:13px;align-items:baseline;}
+.dec-item:last-child{border-bottom:none;}
+.dec-key{font-family:'JetBrains Mono',monospace;font-size:8px;color:var(--fa);line-height:1.5;padding-top:2px;}
+.dec-val{color:var(--mu);line-height:1.5;font-weight:300;}
+.dec-val strong{color:var(--txt);font-weight:500;}
+
+.product-strip{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;}
+.prod-card{background:var(--bg3);border:1px solid var(--bd);border-radius:8px;padding:16px 18px;}
+.prod-tag{font-family:'JetBrains Mono',monospace;font-size:7px;letter-spacing:1px;text-transform:uppercase;color:var(--v2);margin-bottom:6px;}
+.prod-name{font-family:'Sora',sans-serif;font-size:13px;font-weight:600;color:var(--txt);margin-bottom:6px;line-height:1.25;}
+.prod-desc{font-size:11.5px;color:var(--mu);line-height:1.55;font-weight:300;}
+
+.highlight-box{background:rgba(98,2,239,.08);border:1px solid rgba(204,133,255,.2);border-radius:8px;padding:14px 18px;margin-top:14px;}
+.highlight-label{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:1px;text-transform:uppercase;color:var(--v2);margin-bottom:6px;}
+.highlight-text{font-size:13px;color:var(--mu);line-height:1.65;font-weight:300;}
+.highlight-text strong{color:var(--txt);font-weight:500;}
+
+.comp-box{margin-bottom:16px;}
+.comp-title{font-family:'Sora',sans-serif;font-size:13px;font-weight:600;color:var(--txt);margin-bottom:2px;}
+.comp-def{font-size:11.5px;color:var(--fa);margin-bottom:6px;font-style:italic;font-weight:300;}
+
+.footer{margin-top:8px;padding:14px 32px;border-top:1px solid var(--bd);display:flex;justify-content:space-between;}
+.footer-txt{font-family:'JetBrains Mono',monospace;font-size:8px;color:var(--fa);letter-spacing:1px;}
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="masthead">
+    <div class="mh-pre">PowerKraut · Marketing · Functieprofiel</div>
+    <div class="mh-title">Lead SEO<br><em>Organic Growth &amp; Authority</em></div>
+    <div class="mh-sub">Je bent de inhoudelijke autoriteit op het vlak van organische zichtbaarheid — in een domein dat door AI fundamenteel van karakter verandert. Als Lead SEO navigeer je de transitie van traditionele rankingstrategieën naar een geïntegreerde SEO &amp; GEO-aanpak die inspeelt op de verschuiving van consumenten naar LLM's als primair discovery-kanaal. Je definieert de standaard, coacht het team en adviseert klanten proactief over organische risico's en kansen — voordat ze die zelf voelen.</div>
+  </div>
+
+  <div class="profile">
+    <div class="ph-band"></div>
+
+    <div class="ph-inner">
+      <div class="ph-role">Lead SEO</div>
+      <div class="ph-meta">
+        <div class="ph-badge">
+          <span class="ph-badge-label">Locatie</span>
+          <span class="ph-badge-val">Doetinchem / Hybride</span>
+        </div>
+        <div class="ph-badge">
+          <span class="ph-badge-label">Beschikbaarheid</span>
+          <span class="ph-badge-val">32 - 40 uur</span>
+        </div>
+        <div class="ph-badge">
+          <span class="ph-badge-label">Rapporteert aan</span>
+          <span class="ph-badge-val">General Manager</span>
+        </div>
+        <div class="ph-badge">
+          <span class="ph-badge-label">Geeft leiding aan</span>
+          <span class="ph-badge-val">Geen hiërarchische reports</span>
+        </div>
+        <div class="ph-badge">
+          <span class="ph-badge-label">Focus Key Milestone</span>
+          <span class="ph-badge-val">Organic Performance</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="sec-label">Targets &amp; KPI's</div>
+    <div class="clean-list">
+      <div class="clean-item">
+        <span class="clean-item-arrow">→</span>
+        <span><strong>KPI 1: Lancering eerste GEO-product</strong> — Een werkend, klantgericht product is live waarmee organisaties inzicht krijgen in hun LLM-zichtbaarheid en eerste concrete handvatten ontvangen om die te verbeteren. PowerKraut heeft hiermee een aantoonbare eerste claim in het GEO-domein.</span>
+      </div>
+      <div class="clean-item">
+        <span class="clean-item-arrow">→</span>
+        <span><strong>KPI 2: Plan van Aanpak AI-geïntegreerde SEO &amp; GEO-werkwijze</strong> — Het plan van aanpak — inclusief toolstack, werkprocessen en teamrollen — is volledig uitgewerkt en succesvol gepresenteerd aan zowel het team als de directie.</span>
+      </div>
+      <div class="clean-item">
+        <span class="clean-item-arrow">→</span>
+        <span><strong>KPI 3: Werkwijze geïmplementeerd en operationeel</strong> — We werken aantoonbaar conform de nieuwe standaard. GEO-monitoring is actief over het portfolio, AI-tooling is geïntegreerd in de dagelijkse werkwijze en de kwaliteitsnorm voor organische output is geborgd en toetsbaar.</span>
+      </div>
+      <div class="clean-item">
+        <span class="clean-item-arrow">→</span>
+        <span><strong>KPI 4: GEO-dienst schaalbaar — medio jaar 1</strong> — We werken conform een schaalbare GEO-dienstverlening die executeerbaar is zonder directe afhankelijkheid van de Lead SEO. Een eerste sectorspecifiek benchmark-inzicht over LLM-zichtbaarheid is extern gepubliceerd, waarmee PowerKraut een herkenbare marktpositie heeft opgebouwd als inhoudelijke autoriteit in het GEO-domein.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="sec-label">Het SEO Portfolio &amp; Systemen</div>
+    <div class="body-text">Als Lead SEO ben je fundamenteel verantwoordelijk voor de structuur, de operationele kwaliteit en de continue innovatie van de organische zichtbaarheid van klanten — over traditionele zoekmachines én de groeiende GEO-discovery-laag via LLM's.</div>
+
+    <div class="body-text" style="margin-top:8px;"><strong>De ambitie</strong></div>
+    <div class="product-strip">
+      <div class="prod-card">
+        <div class="prod-tag">Core Authority Engine</div>
+        <div class="prod-name">Knowledge Graphs &amp; Gestructureerde Data</div>
+        <div class="prod-desc">Strategische regie over technische SEO-infrastructuur, content authority architectuur en generative engine optimization. De focus ligt op het bouwen van een systeem dat klanten niet alleen hoog rankt in traditionele SERP's, maar dat hen structureel positioneert als authoritative source in de antwoorden van LLM's — gedreven door menselijke signalen, citeerbare content en topical authority.</div>
+      </div>
+      <div class="prod-card">
+        <div class="prod-tag">Signal Intelligence</div>
+        <div class="prod-name">GEO-Monitoring &amp; Proactief Klantadvies</div>
+        <div class="prod-desc">Geïntegreerde datakoppelingen tussen organische kanalen, CRM- en DMS-data van de klant maken het mogelijk om verschuivingen in de discovery-laag te detecteren voordat de klant ze zelf voelt. Reddit-sentimenttrends, AI Overview-zichtbaarheid, oriëntatiefaseverschuivingen: dit zijn de signalen waarmee het SEO-team de klant proactief adviseert over investering in autoriteit en E-E-A-T-content.</div>
+      </div>
+    </div>
+
+    <div class="highlight-box" style="margin-top:16px;">
+      <div class="highlight-label">De AI-Contentvloedgolf</div>
+      <div class="highlight-text">SEO is het vakgebied waar de AI-contentvloedgolf het hardst toeslaat. Generieke AI-pulp overstroomt het web. <strong>Information Gain wordt de scheidslijn</strong> tussen autoriteit en irrelevantie. Jij borgt dat de organisatie deze cultuur heeft: als een AI-tool roept "schrijf tien blogs", is het antwoord van jouw team — "nee, we gaan de klant interviewen voor unieke data die machines niet kunnen genereren."</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="sec-label">Waarom deze rol bestaat</div>
+    <div class="body-text">Het organische kanaal ondergaat een fundamentele transformatie: AI-contentvloedgolven ondermijnen de waarde van generieke SEO, terwijl consumenten hun oriëntatiefase verschuiven naar LLM's. Om de organische slagkracht van het portfolio te waarborgen, is een inhoudelijk autoriteit nodig die beide verschuivingen doorziet en vertaalt naar een heldere standaard, een gecoacht team en proactief klantadvies. Geen kanaalmanager die bijhoudt wat er is, maar een specialist die bepaalt waar het naartoe gaat.</div>
+  </div>
+
+  <div class="section two-col">
+    <div>
+      <div class="sec-label">Wat je doet</div>
+      <div class="clean-list">
+        <div class="clean-item">
+          <span class="clean-item-arrow">→</span>
+          <span><strong>SEO &amp; GEO architectuur ontwerpen</strong> — Je ontwerpt, bouwt en bewaakt de technische SEO-infrastructuur, content authority architectuur en GEO-aanpak voor het volledige klantportfolio — inclusief structured data en knowledge graph als basis voor LLM-zichtbaarheid.</span>
+        </div>
+        <div class="clean-item">
+          <span class="clean-item-arrow">→</span>
+          <span><strong>Team inhoudelijk coachen</strong> — Je coacht digital marketers en specialisten op de inhoud. Je deelt geavanceerde technieken, trekt complexe cases vlot en tilt het inhoudelijke niveau van de specialisten naar eenzame hoogte.</span>
+        </div>
+        <div class="clean-item">
+          <span class="clean-item-arrow">→</span>
+          <span><strong>Proactief klantadvies leveren</strong> — Je vertaalt data-signalen en GEO-trends naar concrete, vooruitkijkende adviezen: "uw oriëntatiefase verschuift naar Reddit en AI-engines — als u nu niet investeert in autoriteitscontent, droogt uw organische funnel over zes maanden op."</span>
+        </div>
+        <div class="clean-item">
+          <span class="clean-item-arrow">→</span>
+          <span><strong>Information Gain bewaken</strong> — Je borgt de cultuur en het proces dat AI-gegenereerde pulp structureel uitsluit. Unieke klantdata, expert-interviews en aantoonbare E-E-A-T zijn de norm, niet de uitzondering.</span>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="sec-label">Wat je beslist — en wat niet</div>
+      <div class="dec-list">
+        <div class="dec-item">
+          <span class="dec-key">Wel</span>
+          <span class="dec-val"><strong>PowerKraut SEO Standaard</strong> — Jij geeft autonoom koers aan de inhoudelijke en technische SEO-standaard, inclusief de GEO- en data-infrastructuurvereisten. Wat jij definieert, is de wet voor alle accounts.</span>
+        </div>
+        <div class="dec-item">
+          <span class="dec-key">Wel</span>
+          <span class="dec-val"><strong>Tooling &amp; Stack</strong> — Selectie en implementatie van SEO- en GEO-tooling en monitoring-infrastructuur binnen de afgesproken kaders.</span>
+        </div>
+        <div class="dec-item">
+          <span class="dec-key">Wel</span>
+          <span class="dec-val"><strong>Inhoudelijke richting SEO-trajecten</strong> — Jij geeft sturing aan de inhoudelijke aanpak van lopende klanttrajecten: van technische prioritering tot contentstrategie en GEO-aanpak. In de transitiefase ligt die regie nadrukkelijk bij jou.</span>
+        </div>
+        <div class="dec-item">
+          <span class="dec-key">Niet</span>
+          <span class="dec-val"><strong>Contentvervaardiging</strong> — Je schrijft geen content voor klanten. Jij bepaalt de norm en de strategie; de productie ligt bij het team of de klant.</span>
+        </div>
+        <div class="dec-item">
+          <span class="dec-key">Niet</span>
+          <span class="dec-val"><strong>Measurement &amp; Data-privacy</strong> — De hardcore meetbaarheid, tagging en privacywetgeving liggen exclusief bij de Lead Measurement.</span>
+        </div>
+        <div class="dec-item">
+          <span class="dec-key">Niet</span>
+          <span class="dec-val"><strong>Uitvoerend handwerk</strong> — Je schrijft geen meta-tags, zoekt geen broken links handmatig en voert geen link-voor-link linkbuilding uit. Je bouwt de systemen en standaarden; anderen voeren ze uit.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="sec-label">Kerncompetenties &amp; Gedragsindicatoren</div>
+    <div class="body-text" style="margin-bottom:20px;">Dit competentiemodel vormt de basis voor de periodieke evaluatie en de doorlopende inhoudelijke coaching van de Lead SEO.</div>
+
+    <div class="clean-list" style="display:grid;grid-template-columns:1fr 1fr;gap:24px 32px;">
+
+      <div class="comp-box">
+        <div class="comp-title">1. Vaktechnisch &amp; Innovatief Vermogen</div>
+        <div class="comp-def">De mate waarin de persoon diepgaande SEO- en GEO-expertise actueel houdt, technologische shifts in het searchlandschap doorgrondt en deze proactief vertaalt naar data-infrastructuur en kwaliteitsstandaarden.</div>
+        <div class="clean-item"><span class="clean-item-arrow">→</span><span>Toont sterke intrinsieke nieuwsgierigheid; ontdekt en test autonoom nieuwe LLM-searchfeatures, Schema.org-uitbreidingen en GEO-methoden voordat deze mainstream worden.</span></div>
+        <div class="clean-item"><span class="clean-item-arrow">→</span><span>Denkt in informatiestructuren: is in staat complexe SEO-materie te vertalen naar schone, gevalideerde data-architectuur die geautomatiseerde marketing-workflows direct kunnen gebruiken.</span></div>
+        <div class="clean-item"><span class="clean-item-arrow">→</span><span>Durft klassieke SEO-aannames actief los te laten en omarmt de verschuiving naar human-signal authority en geautomatiseerde workflows als een strategisch voordeel.</span></div>
+      </div>
+
+      <div class="comp-box">
+        <div class="comp-title">2. Strategisch &amp; Systeemgericht Denken</div>
+        <div class="comp-def">Het vermogen om losse rankingvragen of technische issues te overstijgen en organische zichtbaarheid te benaderen als een samenhangend systeem van signalen, content en klantreizen.</div>
+        <div class="clean-item"><span class="clean-item-arrow">→</span><span>Kijkt bij performancevraagstukken direct naar de achterliggende keten — technische inrichting, content authority, E-E-A-T-signalen — in plaats van symptomen te bestrijden.</span></div>
+        <div class="clean-item"><span class="clean-item-arrow">→</span><span>Houdt bij het adviseren van klanten altijd scherp oog voor de uiteindelijke organische impact op de commerciële funnel, niet alleen op posities of verkeer.</span></div>
+        <div class="clean-item"><span class="clean-item-arrow">→</span><span>Signaleert proactief trends — zoals oriëntatiefaseverschuivingen richting LLM's — en anticipeert hierop voordat het acute zichtbaarheidsproblemen worden voor het portfolio.</span></div>
+      </div>
+
+      <div class="comp-box">
+        <div class="comp-title">3. Praktisch Vermogen &amp; Resultaatgerichtheid</div>
+        <div class="comp-def">Het vermogen om complexe vraagstukken te vertalen naar concrete acties en meetbare uitkomsten — zonder te verzanden in analyse. Strategie heeft waarde als ze ook daadwerkelijk landt.</div>
+        <div class="clean-item"><span class="clean-item-arrow">→</span><span>Stelt heldere prioriteiten en bewaakt de voortgang van plannen tot ze concreet resultaat opleveren; is niet tevreden met een goed verhaal alleen.</span></div>
+        <div class="clean-item"><span class="clean-item-arrow">→</span><span>Schakelt snel van strategisch denken naar operationele executie en neemt anderen daarin mee zonder te wachten op perfecte omstandigheden.</span></div>
+        <div class="clean-item"><span class="clean-item-arrow">→</span><span>Toetst keuzes consequent aan zakelijke relevantie en haalbaarheid; vermijdt theoretische uitwerkingen die niet direct toepasbaar zijn voor het team of de klant.</span></div>
+      </div>
+
+      <div class="comp-box">
+        <div class="comp-title">4. Coachend Leiderschap &amp; Teamtransformatie</div>
+        <div class="comp-def">De vaardigheid om specialisten te transformeren van handmatige uitvoerders naar strategische toezichthouders die data-signalen zelfstandig interpreteren en vertalen naar klantwaarde.</div>
+        <div class="clean-item"><span class="clean-item-arrow">→</span><span>Triggert teamleden om niet louter een taak uit te voeren, maar kritisch te kijken naar wat het data-signaal werkelijk zegt over de organische gezondheid van een klant.</span></div>
+        <div class="clean-item"><span class="clean-item-arrow">→</span><span>Stimuleert actief de cultuur van Information Gain: moedigt specialisten aan om de klant fysiek op te zoeken voor unieke data in plaats van te vertrouwen op geautomatiseerde contenttools.</span></div>
+        <div class="clean-item"><span class="clean-item-arrow">→</span><span>Borgt dat impliciete klantkennis en procesgeheugen structureel worden vastgelegd in de systemen, zodat waardevolle nuances niet verloren gaan bij de overgang naar geautomatiseerde workflows.</span></div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-txt">PowerKraut · Lead SEO Functieprofiel · v2.2</div>
+    <div class="footer-txt">Gebaseerd op PowerLab transitieplan</div>
+  </div>
+
+</div>
+
+</body>
+</html>
